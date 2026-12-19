@@ -81,7 +81,6 @@ Evaluates individual batting and bowling contributions using ball-by-ball data, 
 ## 📁 Project Structure
 
 ```text
-```text
 IPL-Auction-Investment-Match-Performance-Analysis/
 │
 ├── PowerBI/
@@ -99,7 +98,6 @@ IPL-Auction-Investment-Match-Performance-Analysis/
 │   └── Team_Match_Results.png
 │
 └── README.md
-```
 ```
 
 ## 👩‍💻 Author
