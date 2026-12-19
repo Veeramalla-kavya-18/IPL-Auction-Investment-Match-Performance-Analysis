@@ -81,17 +81,25 @@ Evaluates individual batting and bowling contributions using ball-by-ball data, 
 ## 📁 Project Structure
 
 ```text
+```text
 IPL-Auction-Investment-Match-Performance-Analysis/
 │
 ├── PowerBI/
-│   └── IPL_Auction_Analysis.pbix
+│   └── IPL_Project.pbix
 │
 ├── Dataset/
 │   ├── IPLPlayerAuctionData.csv
-│   ├── deliveries_updated_ipl_upto_2025.csv
+│   ├── deliveries_updated_ipl_upto_2025.zip
 │   └── matches_updated_ipl_upto_2025.csv
 │
+├── Screenshots/
+│   ├── Auction_Investment_Trends.png
+│   ├── Auction_Price_Player_Mix.png
+│   ├── IPL_Player_Performance.png
+│   └── Team_Match_Results.png
+│
 └── README.md
+```
 ```
 
 ## 👩‍💻 Author
